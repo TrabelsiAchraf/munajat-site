@@ -25,5 +25,5 @@ python3 -m http.server 8000
 
 ## Updating screenshots
 
-The marketing images come from the Munajat repo (`marketing/raw/en/` for the in-app captures and `marketing/out/en/01_home.png` for the styled hero). Replace `hero.png` / `shot-1.png` … `shot-4.png` as the app evolves.
+The images come from the Munajat repo (`docs/screenshots/` sources: English simulator captures with `-MarketingScreen`, 720 px JPEG). `hero.jpg` is the home (`prayer_home`); `shot-1.jpg` … `shot-5.jpg` are prayer times, How do you feel?, the reader, after the prayer and Memorize. `icon.png` is the app icon exported with `ictool`.
 

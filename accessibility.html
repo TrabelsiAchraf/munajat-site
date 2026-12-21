@@ -55,23 +55,24 @@
     All body and UI text uses the system's semantic font styles (<code>.body</code>, <code>.headline</code>, <code>.subheadline</code>, <code>.footnote</code>, <code>.caption</code>) so they scale with the Larger Text setting and with Bold Text.
   </li>
   <li>
+    <strong>Reduce Motion</strong>
+    With Reduce Motion on, the home sky, the floating cards, the counter and the completion screen stop their animations; every screen is designed to read well when still.
+  </li>
+  <li>
     <strong>Differentiate Without Color</strong>
     No action or state in Munajat is communicated by colour alone. Favorite hearts are filled when active, the counter shows a numeric value, the streak shows a digit, and tabs are paired with icons and text labels.
   </li>
   <li>
-    <strong>Dark Interface</strong>
-    Munajat runs in a deep-navy dark theme at all times by design. Users with light sensitivity have a calm, dark UI without needing to flip the system appearance.
+    <strong>Light Interface</strong>
+    Munajat is always shown in its warm, light palette by design, whatever the system appearance, so the illustrations and colours stay readable.
   </li>
   <li>
     <strong>Sufficient Contrast</strong>
-    The primary palette (white text and warm orange on deep navy) exceeds WCAG AAA contrast ratios for body text. The app uses system semantic colours and asset-catalogue variants that respect the "Increase Contrast" setting.
+    Body text is near-black ink on a cream background, well above WCAG AA contrast; coloured borders and labels are checked against 3:1. The app uses system semantic colours and asset-catalogue variants that respect the "Increase Contrast" setting.
   </li>
 </ul>
 
 <h2>Not yet supported</h2>
-
-<h3>Reduce Motion</h3>
-<p>The dhikr detail screen has subtle animations (a pulsing hint on the counter and a celebration overlay when a category is completed). These currently play even when "Reduce Motion" is enabled. A future update will gate them behind <code>@Environment(\.accessibilityReduceMotion)</code>.</p>
 
 <h3>Captions for audio recitations</h3>
 <p>Audio recitations have no time-synchronised captions. However, the full vocalised Arabic text and its translation are always displayed on the same screen as the audio, so the spoken content is visually present while listening.</p>

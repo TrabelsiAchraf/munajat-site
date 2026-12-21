@@ -3,20 +3,21 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Munajat — Daily adhkar &amp; dua, beautifully on iPhone</title>
-<meta name="description" content="A privacy-first iOS app for the morning, evening and sleep adhkar from Hisn al-Muslim. Built-in counter, audio recitations, daily streak, widget — in Arabic, French and English.">
-<meta property="og:title" content="Munajat — Daily adhkar &amp; dua, beautifully on iPhone">
-<meta property="og:description" content="The adhkar from Hisn al-Muslim in a polished iOS app — counter, audio, daily streak, widget. No tracking, no ads, works offline.">
+<title>Munajat — Adhkar, dua &amp; prayer times for iPhone</title>
+<meta name="description" content="Adhkar from Hisn al-Muslim for what you are going through, guided after-prayer adhkar, memorization and prayer times calculated on your iPhone. Arabic, French and English. Free, no ads, no account.">
+<meta property="og:title" content="Munajat — Adhkar, dua &amp; prayer times for iPhone">
+<meta property="og:description" content="The right dhikr for the moment you are in: Hisn al-Muslim by state of the heart, after the prayer, morning and evening, with prayer times calculated on your iPhone. Free, no ads, no account.">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%99%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="icon.png">
+  <link rel="apple-touch-icon" href="icon.png">
 <style>
   :root {
-    --bg: #0a0f1f;
-    --bg-2: #14132a;
-    --fg: #f5f5f7;
-    --fg-dim: #a8a5c2;
-    --accent: #ff9f1c;
-    --accent-2: #d4af37;
+    --bg: #12403C;
+    --bg-2: #10201E;
+    --fg: #FFFBF4;
+    --fg-dim: #F7C9A6;
+    --accent: #FFC864;
+    --accent-2: #F7A877;
     --card: rgba(255, 255, 255, 0.04);
     --border: rgba(255, 255, 255, 0.08);
   }
@@ -45,18 +46,18 @@
   }
   body::before {
     top: -200px; left: -200px;
-    background: radial-gradient(circle, rgba(255, 159, 28, 0.28), transparent 70%);
+    background: radial-gradient(circle, rgba(255, 200, 100, 0.28), transparent 70%);
   }
   body::after {
     bottom: -200px; right: -200px;
-    background: radial-gradient(circle, rgba(212, 175, 55, 0.22), transparent 70%);
+    background: radial-gradient(circle, rgba(247, 168, 119, 0.22), transparent 70%);
   }
 
   nav {
     position: sticky; top: 0; z-index: 100;
     backdrop-filter: saturate(180%) blur(20px);
     -webkit-backdrop-filter: saturate(180%) blur(20px);
-    background: rgba(10, 15, 31, 0.7);
+    background: rgba(18, 64, 60, 0.78);
     border-bottom: 1px solid var(--border);
   }
   nav .container {
@@ -67,12 +68,7 @@
     font-weight: 700; font-size: 18px; letter-spacing: -0.3px;
     display: flex; align-items: center; gap: 10px;
   }
-  .logo-icon {
-    width: 28px; height: 28px; border-radius: 7px;
-    background: linear-gradient(135deg, var(--accent), var(--accent-2));
-    display: flex; align-items: center; justify-content: center;
-    font-size: 16px;
-  }
+  .logo-icon { width: 30px; height: 30px; border-radius: 8px; display: block; }
   nav ul {
     display: flex; gap: 32px; list-style: none;
     font-size: 14px; color: var(--fg-dim);
@@ -89,10 +85,10 @@
   }
   .btn-primary {
     background: linear-gradient(135deg, var(--accent), var(--accent-2));
-    color: #1a0c00;
-    box-shadow: 0 10px 40px rgba(255, 159, 28, 0.35);
+    color: #10201E;
+    box-shadow: 0 10px 40px rgba(255, 200, 100, 0.35);
   }
-  .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 16px 50px rgba(255, 159, 28, 0.5); }
+  .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 16px 50px rgba(255, 200, 100, 0.5); }
   .btn-secondary {
     background: var(--card); color: var(--fg);
     border: 1px solid var(--border);
@@ -109,7 +105,7 @@
   .hero h1 {
     font-size: clamp(40px, 6vw, 76px);
     line-height: 1.05; letter-spacing: -2px; font-weight: 800;
-    background: linear-gradient(180deg, #ffffff 30%, #a8a5c2 100%);
+    background: linear-gradient(180deg, #ffffff 30%, #F7C9A6 100%);
     -webkit-background-clip: text; background-clip: text; color: transparent;
     margin-bottom: 24px;
   }
@@ -132,7 +128,7 @@
   section h2 {
     font-size: clamp(32px, 4vw, 48px); text-align: center;
     letter-spacing: -1px; font-weight: 800; margin-bottom: 16px;
-    background: linear-gradient(180deg, #ffffff 50%, #a8a5c2 100%);
+    background: linear-gradient(180deg, #ffffff 50%, #F7C9A6 100%);
     -webkit-background-clip: text; background-clip: text; color: transparent;
   }
   section .subtitle {
@@ -150,10 +146,10 @@
     background: var(--card); border: 1px solid var(--border);
     transition: transform 0.2s ease, border-color 0.2s ease;
   }
-  .feature:hover { transform: translateY(-4px); border-color: rgba(255, 159, 28, 0.4); }
+  .feature:hover { transform: translateY(-4px); border-color: rgba(255, 200, 100, 0.4); }
   .feature .icon {
     width: 48px; height: 48px; border-radius: 12px;
-    background: linear-gradient(135deg, rgba(255, 159, 28, 0.22), rgba(212, 175, 55, 0.22));
+    background: linear-gradient(135deg, rgba(255, 200, 100, 0.22), rgba(247, 168, 119, 0.22));
     display: flex; align-items: center; justify-content: center;
     font-size: 24px; margin-bottom: 20px;
   }
@@ -162,7 +158,7 @@
 
   .shots {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
     gap: 24px;
   }
   .shots img {
@@ -175,10 +171,10 @@
   .pricing-card {
     max-width: 440px; margin: 0 auto; padding: 48px 40px;
     text-align: center;
-    background: linear-gradient(180deg, rgba(255, 159, 28, 0.12), rgba(212, 175, 55, 0.04));
-    border: 1px solid rgba(255, 159, 28, 0.3);
+    background: linear-gradient(180deg, rgba(255, 200, 100, 0.12), rgba(247, 168, 119, 0.04));
+    border: 1px solid rgba(255, 200, 100, 0.3);
     border-radius: 24px;
-    box-shadow: 0 30px 80px rgba(255, 159, 28, 0.15);
+    box-shadow: 0 30px 80px rgba(255, 200, 100, 0.15);
   }
   .pricing-card .price {
     font-size: 64px; font-weight: 800; letter-spacing: -2px;
@@ -210,7 +206,7 @@
 <nav>
   <div class="container">
     <a href="#" class="logo">
-      <span class="logo-icon">🌙</span>
+      <img src="icon.png" alt="" class="logo-icon">
       Munajat
     </a>
     <ul>
@@ -224,9 +220,9 @@
 
 <header class="hero">
   <div class="container">
-    <span class="badge">✨ Coming to the App Store</span>
-    <h1>Your daily adhkar,<br>beautifully on iPhone.</h1>
-    <p class="lead">The adhkar from <em>Hisn al-Muslim</em> by Sheikh Saʿīd al-Qaḥṭānī in a polished iOS app. Counter, audio recitations, daily streak, widget — in Arabic, French and English. No tracking, works offline.</p>
+    <span class="badge">New in 1.7 · Prayer times</span>
+    <h1>The right dhikr,<br>at the right moment.</h1>
+    <p class="lead">The adhkar of <em>Hisn al-Muslim</em> by Sheikh Saʿīd al-Qaḥṭānī for what you are going through, guided after the prayer, morning and evening, before sleep — and prayer times calculated on your iPhone. In Arabic, French and English. Free, no ads, no account.</p>
     <div class="hero-cta">
       <a href="https://apps.apple.com/app/id6768824373" class="btn btn-primary">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.05 12.04c-.03-3.18 2.6-4.71 2.72-4.78-1.49-2.17-3.79-2.47-4.61-2.5-1.96-.2-3.83 1.16-4.83 1.16-1.01 0-2.55-1.13-4.19-1.1-2.16.03-4.15 1.26-5.27 3.19-2.25 3.9-.58 9.66 1.61 12.83 1.07 1.55 2.34 3.29 4 3.23 1.61-.07 2.22-1.04 4.16-1.04 1.94 0 2.49 1.04 4.19 1 1.73-.03 2.83-1.57 3.89-3.13 1.23-1.79 1.74-3.53 1.77-3.62-.04-.02-3.4-1.31-3.44-5.19zM13.92 3.2c.89-1.08 1.49-2.59 1.32-4.08-1.28.05-2.83.85-3.76 1.93-.83.96-1.55 2.49-1.36 3.96 1.43.11 2.9-.73 3.8-1.81z"/></svg>
@@ -236,74 +232,75 @@
         Read FAQ
       </a>
     </div>
-    <img src="hero.png" alt="Munajat showing the morning adhkar on iPhone" class="hero-image">
+    <img src="hero.jpg" alt="Munajat home: the evening adhkar of the moment, the next prayer, Maghrib at 16:56, and the six times of the day" class="hero-image">
   </div>
 </header>
 
 <section id="features">
   <div class="container">
     <h2>Built for daily remembrance</h2>
-    <p class="subtitle">Everything you need to keep the habit, nothing you don't.</p>
+    <p class="subtitle">The dhikr for the moment you are in, and the tools to keep it.</p>
+
     <div class="features">
       <div class="feature">
+        <div class="icon">💛</div>
+        <h3>How do you feel?</h3>
+        <p>Anxious, grateful, sad, hopeful… and life's trials: sickness, mourning, debt, insomnia. 15 states, each with the supplications of <em>Hisn al-Muslim</em> that answer it.</p>
+      </div>
+      <div class="feature">
+        <div class="icon">🕌</div>
+        <h3>Prayer times</h3>
+        <p>The next prayer and today's six times on the home screen, calculated on your iPhone, even offline. Your location never leaves it, or simply choose a city. A notification at each prayer if you want one.</p>
+      </div>
+      <div class="feature">
+        <div class="icon">📿</div>
+        <h3>After the prayer, guided</h3>
+        <p>The twelve post-prayer invocations in the book's order, each with its own counter. During the time of a prayer, the home screen offers them.</p>
+      </div>
+      <div class="feature">
+        <div class="icon">👆</div>
+        <h3>One dhikr at a time</h3>
+        <p>Tap anywhere on the screen to count, including 33 / 33 / 34 before sleep. Morning and evening adhkar, and 133 categories in all.</p>
+      </div>
+      <div class="feature">
         <div class="icon">📖</div>
-        <h3>133 categories</h3>
-        <p>Morning, evening and sleep adhkar plus Qur'an, travel, food, healing, Hajj and more — every situation covered.</p>
-      </div>
-      <div class="feature">
-        <div class="icon">✨</div>
-        <h3>Authentic source</h3>
-        <p>Every dhikr comes from <em>Hisn al-Muslim</em> by Sheikh Saʿīd al-Qaḥṭānī. References shown when available.</p>
-      </div>
-      <div class="feature">
-        <div class="icon">🔢</div>
-        <h3>Tap-to-count</h3>
-        <p>A built-in counter for every dhikr. Tap the big circle to increment, progress bar shows where you are.</p>
+        <h3>Authentic sources</h3>
+        <p>299 invocations from <em>Hisn al-Muslim</em>, each with its source. French and English translations quoted from published editions, plus transliteration.</p>
       </div>
       <div class="feature">
         <div class="icon">🎧</div>
         <h3>Audio recitations</h3>
-        <p>Professional recitations streamed from hisnmuslim.com. Tap Listen to hear the dhikr while you read it.</p>
+        <p>Most adhkar can be heard while you read them, streamed from hisnmuslim.com.</p>
+      </div>
+      <div class="feature">
+        <div class="icon">🧠</div>
+        <h3>Learn by heart</h3>
+        <p>Tap Memorize on any dhikr: spaced reviews bring it back at the right time, with a gentle daily reminder.</p>
       </div>
       <div class="feature">
         <div class="icon">🌐</div>
-        <h3>Trilingual</h3>
-        <p>Arabic original with full vocalisation, plus French and English translation and transliteration. Pick your language in Settings.</p>
-      </div>
-      <div class="feature">
-        <div class="icon">❤️</div>
-        <h3>Favorites</h3>
-        <p>Tap the heart on any category card to keep it one tap away in your Favorites tab.</p>
-      </div>
-      <div class="feature">
-        <div class="icon">🔍</div>
-        <h3>Search</h3>
-        <p>Find a dhikr by title, category or Arabic text. Works fully offline.</p>
+        <h3>Arabic, French, English</h3>
+        <p>The whole app in three languages, right-to-left in Arabic. Search inside the texts, translations and transliterations, offline.</p>
       </div>
       <div class="feature">
         <div class="icon">🔔</div>
-        <h3>Customizable reminders</h3>
-        <p>Set the exact times for morning, evening and sleep adhkar reminders. Local notifications, no server involved.</p>
-      </div>
-      <div class="feature">
-        <div class="icon">🔥</div>
-        <h3>Daily streak</h3>
-        <p>A streak counter lights up the moment you read your first dhikr of the day. Skip a day, lose the streak.</p>
+        <h3>Reminders</h3>
+        <p>Morning, evening and sleep adhkar, and your memorization reviews, at the times you choose. Local notifications, no server.</p>
       </div>
       <div class="feature">
         <div class="icon">📲</div>
-        <h3>Home Screen widget</h3>
-        <p>The suggested dhikr for the current period (morning, day, evening) — visible without opening the app.</p>
+        <h3>Widget and streak</h3>
+        <p>The dhikr of the moment on your Home Screen, and a daily streak to keep the habit.</p>
       </div>
       <div class="feature">
         <div class="icon">📤</div>
         <h3>Share as a card</h3>
-        <p>Generate a beautifully formatted image of any dhikr, ready to send to loved ones in any messaging app.</p>
+        <p>Turn any dhikr into a beautiful image, ready to send to the people you love.</p>
       </div>
       <div class="feature">
         <div class="icon">🔒</div>
         <h3>Privacy first</h3>
-        <p>No account, no tracking, no analytics, no ads. Everything is stored on your device. Audio loads from the web with no identifier.</p>
+        <p>No account, no ads, no tracking. Anonymous usage statistics you can turn off in Settings. <a href="privacy.html" style="text-decoration: underline;">Privacy policy</a>.</p>
       </div>
     </div>
   </div>
@@ -312,34 +309,35 @@
 <section id="screenshots">
   <div class="container">
     <h2>See it in action</h2>
-    <p class="subtitle">A calm, native iOS experience for daily remembrance.</p>
+    <p class="subtitle">A calm, colourful, native iPhone app.</p>
     <div class="shots">
-      <img src="shot-1.png" alt="Munajat home screen showing the suggested adhkar for the current period">
-      <img src="shot-2.png" alt="Munajat dhikr detail with counter and audio button">
-      <img src="shot-3.png" alt="Munajat favorites screen">
-      <img src="shot-4.png" alt="Munajat settings screen with notification reminders">
+      <img src="shot-1.jpg" alt="Prayer times in Paris: Fajr, sunrise, Dhuhr, Asr, Maghrib and Isha, with a notification bell for each prayer">
+      <img src="shot-2.jpg" alt="How do you feel? Eight emotions and seven life trials, each with its adhkar">
+      <img src="shot-3.jpg" alt="The reader: one dhikr at a time, with Listen, Memorize, Favorite and Share, and a counter you tap anywhere">
+      <img src="shot-4.jpg" alt="After the prayer: the twelve invocations in order, each with its counter">
+      <img src="shot-5.jpg" alt="Memorize: cards to review today and your progress">
     </div>
   </div>
 </section>
 
 <section id="price">
   <div class="container">
-    <h2>Free, forever.</h2>
-    <p class="subtitle">No subscription. No in-app purchases. No ads. Made as a gift for the community.</p>
+    <h2>Free.</h2>
+    <p class="subtitle">No subscription, no ads, nothing locked. If Munajat is part of your day, you can help cover its costs with an optional one-time contribution in Settings.</p>
+
     <div class="pricing-card">
       <div class="price">Free</div>
-      <div class="price-note">All features included · all future updates included</div>
+      <div class="price-note">Every feature included · every update included</div>
       <ul>
-        <li>133 categories of adhkar &amp; dua</li>
-        <li>Tap-to-count counter on every dhikr</li>
-        <li>Audio recitations for every entry</li>
+        <li>Adhkar for 15 states of the heart and life trials</li>
+        <li>Prayer times and notifications</li>
+        <li>Guided after-prayer adhkar</li>
+        <li>133 categories from Hisn al-Muslim</li>
+        <li>Audio recitations</li>
+        <li>Memorization with spaced reviews</li>
         <li>Arabic / French / English</li>
-        <li>Favorites &amp; full-text search</li>
-        <li>Customizable daily reminders</li>
-        <li>Daily streak with history</li>
-        <li>Home Screen widget</li>
-        <li>Share any dhikr as an image</li>
-        <li>No tracking, no ads, no account</li>
+        <li>Favorites, search, reminders, widget</li>
+        <li>No ads, no account, no tracking</li>
       </ul>
       <a href="https://apps.apple.com/app/id6768824373" class="btn btn-primary" style="width: 100%; justify-content: center;">
         Download on the App Store

@@ -33,51 +33,67 @@
 
 <h2>Quick Start</h2>
 <ol>
-  <li>Open Munajat. The home tab shows the verse, your streak, a suggested category for the current period, and the grid of all 133 categories.</li>
-  <li>Tap any category to open its adhkar in a swipeable list.</li>
-  <li>Inside a dhikr, tap the large circle to count repetitions. Tap <strong>Listen</strong> to play the recitation.</li>
-  <li>In the <strong>Settings</strong> tab, enable the three notification reminders (morning, evening, sleep) and pick the times you want.</li>
+  <li>Open Munajat. The home shows the adhkar of the moment (morning, evening or sleep), the next prayer once prayer times are on, and shortcuts to <strong>After prayer</strong>, <strong>How do you feel?</strong>, <strong>Morning</strong>, <strong>Sleep</strong> and <strong>All adhkar</strong> (133 categories).</li>
+  <li>The reader shows one dhikr at a time: tap anywhere on the screen to count. Tap <strong>Listen</strong> to hear the recitation, <strong>Memorize</strong> to add it to your reviews.</li>
+  <li>To see prayer times, tap <strong>Turn on</strong> on the « Prayer times » card of the home, then <strong>Use my location</strong> or <strong>Choose a city</strong>.</li>
+  <li>In the <strong>Settings</strong> tab, choose the language, your reminders (morning, evening, sleep, memorization) and the prayer times settings.</li>
 </ol>
 
 <h2>Frequently Asked Questions</h2>
 
+<h3>How are prayer times calculated? They differ from my mosque.</h3>
+<p>They are calculated on your iPhone from your position or the city you chose, with the methods and rules of Mawaqit's open-source calculation library; the method of your country is suggested. A mosque often publishes its own timetable, which no calculation can match exactly. In <strong>Settings → Prayer times</strong> you can change the method and the Asr school, and move each prayer by up to 30 minutes to match your mosque. For congregational prayer, follow your mosque's times.</p>
+
+<h3>Is my location sent anywhere?</h3>
+<p>No. Only an approximate location is asked, it is rounded to about 1 km and stays on your iPhone; even the city name comes from a list inside the app. You can also choose a city without sharing your location. See the <a href="https://trabelsiachraf.com/munajat-site/privacy.html">privacy policy</a>.</p>
+
+<h3>I don't receive prayer notifications.</h3>
+<ul>
+  <li>Open the system <strong>Settings</strong> app → Munajat → Notifications and make sure Allow Notifications is on.</li>
+  <li>In Munajat, open <strong>Settings → Prayer times → Notifications</strong>, or tap the bell next to a prayer on the prayer times screen.</li>
+  <li>Open Munajat from time to time: notifications are planned about twelve days ahead and refilled when the app opens (and in the background when iOS allows it).</li>
+</ul>
+
 <h3>Audio does not play.</h3>
 <ul>
-  <li>Audio requires an Internet connection — recitations are streamed from hisnmuslim.com.</li>
+  <li>Audio requires an Internet connection — recitations are streamed from hisnmuslim.com. Most adhkar have one; a few, such as evening wordings that differ from the morning ones, do not.</li>
   <li>Make sure your device is not in Airplane Mode and that mobile data or Wi-Fi is enabled.</li>
   <li>Audio plays even when your phone is on silent (the app uses the spoken-audio mode).</li>
 </ul>
 
-<h3>I don't receive notifications.</h3>
+<h3>I don't receive my reminders.</h3>
 <ul>
   <li>Open the system <strong>Settings</strong> app → Munajat → Notifications. Make sure Allow Notifications is on.</li>
-  <li>Inside Munajat, open the <strong>Settings</strong> tab and toggle on the slot you want (Morning, Evening, Sleep), then choose the time.</li>
-  <li>iOS may delay or batch notifications based on Focus modes and Do Not Disturb.</li>
+  <li>Inside Munajat, open the <strong>Settings</strong> tab and turn on the reminder you want (morning, evening, sleep, memorization), then choose the time.</li>
+  <li>iOS may delay or silence notifications with Focus modes and Do Not Disturb.</li>
 </ul>
 
 <h3>The counters reset every day. Is that a bug?</h3>
 <p>No — that's intentional. Each new day starts every counter at zero so you can begin fresh. Your daily streak still advances as soon as you read your first dhikr that day.</p>
 
 <h3>My daily streak disappeared.</h3>
-<p>The streak is based on the Gregorian calendar date in your local time zone. Changing the system calendar to Hijri does not erase your history — the data is kept locally and uses a stable storage key. If you skipped a full day, the current streak resets to 0, but your <em>best streak</em> stays.</p>
+<p>The streak is based on the Gregorian calendar date in your local time zone. Changing the system calendar to Hijri does not erase your history. If you skipped a full day, the current streak starts again; your best streak is kept.</p>
 
-<h3>Can I add my own custom adhkar?</h3>
-<p>Not in version 1.0. The content is curated from <em>Hisn al-Muslim</em> to keep it consistent and verifiable.</p>
+<h3>Can I add my own adhkar?</h3>
+<p>No. The content comes from <em>Hisn al-Muslim</em>, with each source cited and translations quoted from published editions, to keep it consistent and verifiable. You can keep the ones you read most in <strong>Favorites</strong>.</p>
 
 <h3>Does Munajat work offline?</h3>
-<p>Yes — all the texts, translations and counters work fully offline. The only feature that needs the network is the audio recitations (streamed) and the optional share-as-image (which is computed locally anyway).</p>
+<p>Yes — the texts, translations, counters, memorization and prayer times work fully offline. Only the audio recitations need the network.</p>
 
-<h3>The Arabic text shows in French/English order on my phone.</h3>
-<p>Make sure your phone language is set to Arabic, or change the language inside Munajat from the system Settings → Munajat → Language. The whole UI flips to right-to-left when Arabic is selected.</p>
+<h3>How do I change the language?</h3>
+<p>Open the <strong>Settings</strong> tab → <strong>Language</strong> and pick Arabic, French or English. The whole interface flips to right-to-left in Arabic.</p>
 
 <h3>How do I share a dhikr?</h3>
-<p>Open a dhikr, then tap the <strong>Share</strong> button. Munajat generates a styled image card with the Arabic text, translation and source. You can send it via any sharing extension (Messages, WhatsApp, AirDrop, etc.).</p>
+<p>Open a dhikr, then tap the <strong>Share</strong> button. Munajat makes an image card with the Arabic text, translation and source, ready for Messages, WhatsApp, AirDrop and others.</p>
 
-<h3>How do I pin the widget?</h3>
-<p>Long-press on an empty area of your Home Screen → tap <strong>+</strong> top-left → search for <strong>Munajat</strong> → pick a size → Add Widget. The widget shows the suggested dhikr for the current period (morning, day, evening). Tap it to open the corresponding category.</p>
+<h3>How do I add the widget?</h3>
+<p>Long-press an empty area of your Home Screen → tap <strong>Edit</strong> → <strong>Add Widget</strong> → search for <strong>Munajat</strong> → pick a size. The widget shows the dhikr of the moment and your streak; tap it to open that dhikr.</p>
 
-<h3>Which iPhones are supported?</h3>
-<p>Every iPhone running iOS 18.4 or later. iPad is also supported (universal app).</p>
+<h3>Is Munajat free?</h3>
+<p>Yes, entirely: no ads, no subscription, nothing locked. If the app is part of your day, you can help cover its costs with an optional one-time contribution from <strong>Settings</strong>, through Apple.</p>
+
+<h3>Which devices are supported?</h3>
+<p>iPhone and iPad running iOS 17 or later.</p>
 
 <h2>Contact</h2>
 <p>Still stuck, found an error in the content, or have a suggestion? Email <a href="mailto:trabelsiachraf.devapps@gmail.com">trabelsiachraf.devapps@gmail.com</a> — every message is read.</p>
